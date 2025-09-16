@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Compañía de Proyección Escénica Adagio | Danza en Santa Cruz, Guanacaste</title>
+  <meta name="description" content="Compañía de Danza y Proyección Escénica Adagio: formación artística y espectáculos. Cultura, salud y valores para la juventud costarricense.">
+
+  <!-- Fonts: Pack solicitado -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Títulos -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800;900&family=Abril+Fatface&family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Subtítulos -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&family=Poppins:wght@300;400;600;700;800&family=Raleway:wght@600;700&display=swap" rel="stylesheet">
+  <!-- Párrafos -->
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Open+Sans:wght@400;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <!-- Acentos -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Pacifico&family=Great+Vibes&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header / Navbar -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Ir al inicio">
+        <img class="brand-logo" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/481988157_962939772663432_714098607035278162_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cS45J_KZuPcQ7kNvwFC5wqj&_nc_oc=AdkeDAhgWPEKPExABgAxUP34vK0Ve9QYOks0-1ZCQ27dJP_sUYBXSTafAFOjOL6pxzo&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=TOZGsXkDnLGYOqCJaI4gjQ&oh=00_AfaN1GaTkb7YDzjE9Qz5EN2B0b9jDF8CApN9UNU9MsVYbg&oe=68BD547D" alt="Logo Adagio" referrerpolicy="no-referrer">
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a class="nav-link" href="#services">Servicios</a>
+        <a class="nav-link" href="#gallery">Galería</a>
+        <a class="nav-link" href="#about">Sobre nosotros</a>
+        <a class="nav-link" href="#enroll">Matrícula</a>
+        <a class="nav-link" href="#bookings">Contrataciones</a>
+        <a class="btn btn-primary btn-small ripple" href="#contact">Contacto</a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-controls="navLinks" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <span class="nav-underline" aria-hidden="true"></span>
+  </header>
+
+  <!-- Toast (confirmaciones) -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Hero -->
+  <section class="hero parallax" id="home" aria-label="Hero Adagio">
+    <div class="container hero-inner reveal">
+      <div class="hero-copy">
+        <h1 class="title-display"><span>Compañía Adagio</span><br>Danza que transforma vidas</h1>
+        <p>Proyecto social fundado en 2016 que incentiva el aprecio de la danza como arte y forma de vida. Formación y espectáculos con impacto cultural y humano en Santa Cruz, Guanacaste. </p>
+        <div class="hero-ctas">
+          <a class="btn btn-primary ripple" href="#enroll">Matricúlate</a>
+          <a class="btn btn-outline ripple" href="#bookings">Contrata un show</a>
+        </div>
+        <div class="hero-slogan accent-script">Cultura • Salud • Valores</div>
+      </div>
+
+      <div class="hero-badge floaty">
+        <div class="badge">
+          <span class="badge-title">Desde 2016</span>
+          <span class="badge-sub">Cultura • Salud • Valores</span>
+        </div>
+      </div>
+    </div>
+    <!-- partículas -->
+    <div class="particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section" id="services">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Servicios</h2>
+        <p class="subtitle">Formación artística para niñez y juventud + shows escénicos de alto impacto.</p>
+      </header>
+
+      <div class="grid services">
+        <!-- Formación Artística -->
+        <article class="card service-card reveal-up">
+          <div class="card-media" style="background-image:url('https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/508549175_9714221525369812_2154989188021252203_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WrUEpOAfbmEQ7kNvwHVsGMw&_nc_oc=Adk6PH1ia-k2pfAcQwiOuEVRdaYvFnSSUMex3KBiFKtQBhMGjGDZDdG3MMPN1Xo5o6Y&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=9c5A7M2K3bJRVPJ_zvzMtQ&oh=00_AfZXZ4whn-hmKIVwSmYEEw-hYOUJY6zE1Y1a-yj2FzYP5Q&oe=68BD3C16')"></div>
+          <div class="card-body">
+            <h3>Formación Artística en Danza</h3>
+            <p>Espacio de enseñanza y desarrollo artístico para niños y jóvenes. Disciplina, creatividad y expresión corporal, con valores y trabajo en equipo.</p>
+            <div class="meta">
+              <span>Niñez y juventud</span>
+              <span>💰 $50/mes</span>
+            </div>
+            <div class="actions">
+              <button class="btn btn-secondary ripple" data-open="modal-formacion">Detalles</button>
+              <a class="btn btn-primary ripple" href="#enroll">Matricular</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Shows -->
+        <article class="card service-card reveal-up delay-1">
+          <div class="card-media" style="background-image:url('https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476370823_941204318170311_7020812426024819627_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=DqdDGVLGFPwQ7kNvwEuNvyj&_nc_oc=AdnVGdUQ3jirL2pwJOcg82TLCU4uO2PanBCwvPcHXgdi3oErAtvSprc4kuAY_BET8Cs&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=VG1XRc6j-Jg-wILoeZvM3w&oh=00_AfZNhMeg_19YDsyYGTWRUgKqeJSpivsQtWwu-0oiDCRY_Q&oe=68BD694B')"></div>
+          <div class="card-body">
+            <h3>Shows / Espectáculos</h3>
+            <p>Paquetes temáticos: urbano, latino, folklor, fantasía, Broadway y multicultural.</p>
+            <div class="meta">
+              <span>Desde</span>
+              <span>💰 $750</span>
+            </div>
+            <div class="actions">
+              <button class="btn btn-secondary ripple" data-open="modal-shows">Ver shows</button>
+              <a class="btn btn-primary ripple" href="#bookings">Contratar</a>
+            </div>
+          </div>
+        </article>
+
+        <!-- Comunidad -->
+        <article class="card service-card reveal-up delay-2">
+          <div class="card-media" style="background-image:url('https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/57070960_1954040838054625_2137089689704726528_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=e_5pXd7pkrsQ7kNvwHJQw55&_nc_oc=AdkT9bfJrtYyGmfgzicg3P14hgXKAb0ZOkpkSrqgAvPk1g567Q5X-JUCqJR2Yx_OHOI&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=pqpDhGh8jVIlldTvSQz7OQ&oh=00_AfatYy02OHjibgKpu1uyq2rRfV_vMGEjt6hF9MKAe3O4iA&oe=68DEECDB')"></div>
+          <div class="card-body">
+            <h3>Cultura & Comunidad</h3>
+            <p>Identidad, disciplina, trabajo en equipo, vocación de servicio, creatividad y belleza. </p>
+            <div class="actions">
+              <!-- Ahora dorado -->
+              <a class="btn btn-primary ripple" href="#about">Conócenos</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería (grid estilo la-tradicion) -->
+  <section class="section section-alt" id="gallery">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Galería</h2>
+        <p class="subtitle">Explora por categoría. Haz clic para ampliar.</p>
+        <div class="filters" role="tablist" aria-label="Categorías">
+          <button class="chip active" data-target="#gal-formacion" role="tab" aria-selected="true">Formación</button>
+          <button class="chip" data-target="#gal-urban">Urban Pulse</button>
+          <button class="chip" data-target="#gal-alma">Alma Latina</button>
+          <button class="chip" data-target="#gal-raices">Raíces Ticas</button>
+          <button class="chip" data-target="#gal-epica">Épica Fantasía</button>
+          <button class="chip" data-target="#gal-broadway">Broadway Lights</button>
+          <button class="chip" data-target="#gal-ritmos">Ritmos del Mundo</button>
+        </div>
+      </header>
+
+      <!-- Cada categoría como grid -->
+      <div class="gallery-set show reveal" id="gal-formacion" aria-label="Formación Artística">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Formación 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/482016373_959331609690915_5219039374797317201_n.jpg?stp=cp6_dst-jpg_tt6&_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=ucBJCzUW6BYQ7kNvwEBRtgW&_nc_oc=AdmNzS5XhsNcinDVNcqyC3rfb4cc-YlIfwVoixNXUyQ8pAO80-SQfYE091rw1X-Petk&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=hppRI7SJ_ISF9gXTE3Viwg&oh=00_AfYULmeD6Klp-S1rZQxcAQaBPP9Ain3TXkzyDQSCIOoFow&oe=68BD541D">
+          <img referrerpolicy="no-referrer" alt="Formación 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/67804374_2149219528536754_8328739682061910016_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=IWzqF0G5pJEQ7kNvwFKEtWQ&_nc_oc=Adn5ELrsTTQAbXQS8-Q6YzM-Ru-gsEvDB-g3xv9OZy77xssebmTe-UlTuD_wTrA4vK8&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=D4c44PfkIzozZ9yIRDjELA&oh=00_AfYlEScs6ftBKVFbYUf67O-713GuozVgFFJtJnKEagaUsw&oe=68DEE54C">
+          <img referrerpolicy="no-referrer" alt="Formación 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/508549175_9714221525369812_2154989188021252203_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=833d8c&_nc_ohc=WrUEpOAfbmEQ7kNvwHVsGMw&_nc_oc=Adk6PH1ia-k2pfAcQwiOuEVRdaYvFnSSUMex3KBiFKtQBhMGjGDZDdG3MMPN1Xo5o6Y&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=9c5A7M2K3bJRVPJ_zvzMtQ&oh=00_AfZXZ4whn-hmKIVwSmYEEw-hYOUJY6zE1Y1a-yj2FzYP5Q&oe=68BD3C16">
+          <img referrerpolicy="no-referrer" alt="Formación 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/51791253_1863984603726916_1325653016098897920_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=3cekSjc5RwsQ7kNvwFAa0ry&_nc_oc=AdnfGIf31kEcuqNoXuSs61dret9OH9uzsVvY-YZhm9JliJdLP_QZ4dzeAWPT_VZ46r4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=UpaYx2BGXRJqYi2WiVXa9A&oh=00_AfZE--_jHupgq0jU6Wvl8JwtvBFvz2fhvrl3p1-AFZGJUg&oe=68DEF8C6">
+          <img referrerpolicy="no-referrer" alt="Formación 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/52013956_1863914550400588_3712675524296835072_n.jpg?_nc_cat=110&ccb=1-7&_nc_sid=833d8c&_nc_ohc=XP1ELXQUdL4Q7kNvwE5LXut&_nc_oc=AdmtpIuOaefpyCUoWHLCWcYSa86HVefCBsUr-5o6OQS90k5pcJg5x37JUV4ixVO-OX4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=1EcrdvftfhtOmrmJvQHayg&oh=00_Afa8b4N4kx2_JlGMZyqavHjs-UEUHIBiRB6b8o8O9uIq1g&oe=68DEF2CA">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-urban" aria-label="Urban Pulse">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Urban 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/83297731_2476520779139959_5663026976638631936_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=2J2mDuenPTMQ7kNvwHiax_f&_nc_oc=AdnUMWmGOlaTRQWW7wxEkBn8hh523Sf6iOKcuoYZto3Lx0ng3hkWOHalh4w4E4SAfy0&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=6Z3aLuXP23u6rmqget6Tfw&oh=00_AfbXVqs_AEr0kMSsvlhkzIIcO55aYck-H6nR_IL5-Is7tA&oe=68DEEFBD">
+          <img referrerpolicy="no-referrer" alt="Urban 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/475953623_8794402897351684_5714200514371360798_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=rn5woitj6nIQ7kNvwG7yopt&_nc_oc=AdlCuUByU7N8ExdDW132YoJulVwwNmD7j2z2vBuyZHt7KkyeEQ0ludAyPSE4vEq1G6A&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=iUIKjPgmZdJzxhQ7QhJUGA&oh=00_Afa3Ys6FH_wS10pwxv-GadPpSnDmL3YqObhOAAazS9giQw&oe=68BD31A1">
+          <img referrerpolicy="no-referrer" alt="Urban 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/509085648_9709357079189590_8025852565649286103_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=biER1jeSv4AQ7kNvwFcspZx&_nc_oc=AdnpNM6PjXC5NXEm_vD_-q9zKAJRo598bmf1-O2YHUkH70-tQT0Une26VJJOMxt9o3U&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=6_xZYHlzgLrDB0YgAXkg9g&oh=00_AfYsEsOt8j1JjUHgAgiO1N4E38p6pxw3FoKkaDVFA5yAxg&oe=68BD50B3">
+          <img referrerpolicy="no-referrer" alt="Urban 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/82967537_2476523439139693_4953729727752830976_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=BDE0BIYbTeoQ7kNvwGTW8am&_nc_oc=AdmyKk0cYM6ufzi_gO6u0jGZCgpuuyzZFUUJRws_h-Hgp7mh3wv6WqJe3tIoUuL0x-o&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=FScBXSWBpwvqmAP8zWMltg&oh=00_AfbB8XL56clqCMxwvuSydECpl9mHUucbzjwrxH6BQ_mdUw&oe=68DECF57">
+          <img referrerpolicy="no-referrer" alt="Urban 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/82549343_2476523502473020_6329482648301338624_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=PMuY8TA9geMQ7kNvwHfMEiZ&_nc_oc=Adm69S2ZEkf5QbJ3NIkpKBR6Xh7Aj93KFBve0AmxPP2QOyMomPzDY_otz_vPH9HiNS4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=mgh2ntRbHxxGJBVGVZLQsw&oh=00_AfZepzjVALyQoqfuAc3nRWr7twBuE9V6G7jEsEQAYZ8mKw&oe=68DEF258">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-alma" aria-label="Alma Latina">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Alma 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476158695_8794402944018346_5536398948143442751_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=t6G366o1JUoQ7kNvwGbH_i3&_nc_oc=Adlc37jzG9doX1YlrI0xubzEy4mzIeZuBrzS4qrpTE5qbFlHzpCL_lMJlaOVj6nJh9o&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=UcHrr5XoExshxU1MAeOKdQ&oh=00_Afby--TzYFHWnDcSqyDDpATqJSH5CVKKeORKqDOn_Chl9A&oe=68BD3866">
+          <img referrerpolicy="no-referrer" alt="Alma 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/82949595_2476521635806540_133355393056243712_n.jpg?_nc_cat=101&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=NN0MVZUlcpYQ7kNvwHByFeo&_nc_oc=AdnuNc1MBcaGpU2roqepOQzpfVCRjBjXJJcVBu1_YWzmlKYEKzxCzGyc-0RGep0KxA4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=I6iQBGQlz1a-bqDkM4benw&oh=00_AfYSL6bbrzCQ0pvKRMi5TWO2xr9r8hLOUnhP-ki-ijdvFg&oe=68DEF33C">
+          <img referrerpolicy="no-referrer" alt="Alma 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/82977456_2476521179139919_6597957115489288192_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=T_Y056GQc9cQ7kNvwG1_zdf&_nc_oc=AdmLTEWFC5_6SLLs9NuUh53SGNuycv66RcCH2beinzMadxCRlYsQHz4VweN-ZPCekKw&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=kjTdVwxL2qD8JgJOfuTRNA&oh=00_AfZhwuGR4AqwmXw7n5sQCP439csg_QrtWwhGSHIi-IXOMQ&oe=68DED901">
+          <img referrerpolicy="no-referrer" alt="Alma 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/83015273_2476524192472951_6573762937645694976_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=JlYmnIi3zN0Q7kNvwEaNCn7&_nc_oc=AdmTD-9fY0Ze16xdXYnduiS7xpunQLBK4-N9JY2fb5hrcgvLXzOYJvlCVq9AiRTAsbo&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=0y5U8BP9wUWL-JeaZcKjJw&oh=00_AfayAKKAa5HyEjgVfOP3eDfF3Xk458O3vYcBBCLrn5DtHQ&oe=68DEDFB6">
+          <img referrerpolicy="no-referrer" alt="Alma 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/83644764_2476524252472945_741307957970468864_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=cf85f3&_nc_ohc=gv8KimLhLukQ7kNvwH6QJpL&_nc_oc=Adnq-KTm1QdgD-bHIU0AB3urGeAGdgOo7ReNLLZomffj8RPUS849GiT7IxJ4iHA_aPk&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=_kOGtgR_rEZq27ofX3HJCA&oh=00_Afatxqo0om-JMTyJMTZLf7Q3w9p45xrxfYRxNqyfd5KLTQ&oe=68DEE70C">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-raices" aria-label="Raíces Ticas">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Raíces 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/57070960_1954040838054625_2137089689704726528_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=833d8c&_nc_ohc=e_5pXd7pkrsQ7kNvwHJQw55&_nc_oc=AdkT9bfJrtYyGmfgzicg3P14hgXKAb0ZOkpkSrqgAvPk1g567Q5X-JUCqJR2Yx_OHOI&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=pqpDhGh8jVIlldTvSQz7OQ&oh=00_AfatYy02OHjibgKpu1uyq2rRfV_vMGEjt6hF9MKAe3O4iA&oe=68DEECDB">
+          <img referrerpolicy="no-referrer" alt="Raíces 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/56897030_1954039364721439_7582855453617422336_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=DBxhcrTpqLMQ7kNvwE1ncGL&_nc_oc=AdnNT2OxLd-ph_zqgzhKjFwyqfC9VO_Pn5aZmf6fGV6hxNSyUTJpxk8cRX1HmjqZvXI&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=1T5lbXyNZpIjo_UQK8r6vg&oh=00_AfZAK8of5eW5JQsIyxo5dQK1gzMA-O6UisIBi53Y0hkytg&oe=68DEEE61">
+          <img referrerpolicy="no-referrer" alt="Raíces 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/57045336_1954039218054787_5176343075319971840_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LNgZVRNVBE8Q7kNvwFP_OBt&_nc_oc=Adlpfm1OXcdO1ium4-8uHCBrgFhJ2hOeDGg82OWRRIZVijaXzDNC28NsxG1o_Uvew7M&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=wMq5Mb1xEZy9GUM_T8vSkA&oh=00_AfaM6SGXp1ITjN7VKl1Ib3MvLdBYTzndBtA1rziwVMFRFw&oe=68DEFFD0">
+          <img referrerpolicy="no-referrer" alt="Raíces 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/57083430_1954040558054653_3251620504582225920_n.jpg?_nc_cat=104&ccb=1-7&_nc_sid=833d8c&_nc_ohc=huUVTP82v4EQ7kNvwEFpPhK&_nc_oc=AdlWE9xByQNcRP8qomRuOwcNqrArmsGFOYqLnnwHnBuzUb0bqLerx1qKh2UnciY8otw&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=yUtiI4hbMG0HvX1RX6VKRw&oh=00_AfYsDxoIsiSrAkN_yNYE6mLA12lSOg-jns4oSHR12T1ExA&oe=68DEFBF3">
+          <img referrerpolicy="no-referrer" alt="Raíces 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/57001904_1954039054721470_3658828467039895552_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=833d8c&_nc_ohc=459k5GLU7OUQ7kNvwGzGMy0&_nc_oc=Adk0QnriMMkhvldZqkF59rP-P3GKR2MS5J2Pk4elCqcvY4xTWvG6wq4wmzNLG9XhZhg&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=SYzc6WC0DL70zzY_AYR2ug&oh=00_AfaYAkzl71UeAWmk8vHaaa7zFV6aEo26wNIRkw4jh_yRWg&oe=68DEED16">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-epica" aria-label="Épica Fantasía">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Épica 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/510461453_9707608666031098_974772750153214327_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=127cfc&_nc_ohc=3jjOz2JfW8cQ7kNvwEDIJGj&_nc_oc=AdkL3r9XlDBISVRSvTxzLpfDVOr10YLXliSV6csdlCXnyumLjxDTnm-HZeHnZJV1j-c&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=i_0hgkjl9mrnAuqiGJ0nWg&oh=00_Afaa0V9p5KSTfBGDXCdehh-V-gLAbwg3blXZuu_oPyOzAA&oe=68BD66FB">
+          <img referrerpolicy="no-referrer" alt="Épica 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/510028027_9707608766031088_986388850731873437_n.jpg?_nc_cat=105&ccb=1-7&_nc_sid=cc71e4&_nc_ohc=rI-F0QBZY-AQ7kNvwHI_XsQ&_nc_oc=Admx46Uc3_QuV_vXLW25hQj-7c3_qwMz2oWq3LKVnKGpB6jb_NRO-7tPi-2CJdZGYY8&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=u5YFcFDJouYsJ7D3lCFCaw&oh=00_AfbXOyi0SPaq1jIzVy5_cMbsaxiuxTtfRt8GboYsoGnlmA&oe=68BD3F5D">
+          <img referrerpolicy="no-referrer" alt="Épica 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/509227753_9707608536031111_1592876812076784418_n.jpg?_nc_cat=106&ccb=1-7&_nc_sid=127cfc&_nc_ohc=YQEh82bOQ4wQ7kNvwEsJw9J&_nc_oc=Adk03td8WTNOqw51BXrysLFlEycKdqMhaAzAMH6Idyc3jNc5GWMLmJtgkfeCh-qMb_E&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=Amb_y5XLfS0CELoy2zwuZg&oh=00_AfbLpYntihDdbU9WJzFc64lvsikKEtAiUoGowuHb0rYnpA&oe=68BD4ABE">
+          <img referrerpolicy="no-referrer" alt="Épica 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476442466_941204161503660_7682802993084240023_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=mVs9uMQgstEQ7kNvwEtP1u9&_nc_oc=AdlCX_b8dehcz8NpN7YeN4z0QZZlJt-i59Gn2ubJn-EtxU3spHmJE-iZZEsJWNuHQUE&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=VBdinjkC4N0EA54HgLs9Ug&oh=00_Afb7qKBnu_uUzsp7px9MZN41r1onbSx-d9AYt8e5cWxUCw&oe=68BD5114">
+          <img referrerpolicy="no-referrer" alt="Épica 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/78933396_2381088795349825_5912928072503394304_n.jpg?_nc_cat=102&ccb=1-7&_nc_sid=833d8c&_nc_ohc=blgYRsBtxAwQ7kNvwFonHvl&_nc_oc=AdlclONGre-NLiZf1JgGI8PN1wAwb9vDQDNHm0HmPpQfQiN32pxnfPaGWzuXopqLkXA&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=xYXcNfzWOwAjcWKcZbxKMg&oh=00_AfbDrIRAQo9ONSc3cTf_8vFx4fatFFRerZN9pMO0gL86Yg&oe=68DEFD15">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-broadway" aria-label="Broadway Lights">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Broadway 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476370823_941204318170311_7020812426024819627_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=833d8c&_nc_ohc=DqdDGVLGFPwQ7kNvwEuNvyj&_nc_oc=AdnVGdUQ3jirL2pwJOcg82TLCU4uO2PanBCwvPcHXgdi3oErAtvSprc4kuAY_BET8Cs&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=VG1XRc6j-Jg-wILoeZvM3w&oh=00_AfZNhMeg_19YDsyYGTWRUgKqeJSpivsQtWwu-0oiDCRY_Q&oe=68BD694B">
+          <img referrerpolicy="no-referrer" alt="Broadway 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476445771_941204104836999_7750548152424666922_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=qJHN2IppB6qQ7kNvwEfFWce&_nc_oc=AdkOELc3uJ791tr3UBIntTmd6Tz2Zt6hX5v8yVnwPhiNTrRoPb0dWDJiWcI9qpmh0R4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=n-jh4jXJdPSrc0a1kb9KIw&oh=00_AfYvRofDm6mXkLWvP4KpohyfGkXyWxwejnZ6OYn2Dvf5yQ&oe=68BD528E">
+          <img referrerpolicy="no-referrer" alt="Broadway 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/475970616_941204158170327_5498208378616460010_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=q34j-MSASDUQ7kNvwGdoYjb&_nc_oc=AdnI7_FUktLZ-MdClYgWKEkDErgNT-VVNJLOWHVRxla7ykujfMAHiw2cWyvlN9C7xMc&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=1UelD8xNJ2JD74nXZ6nJ_g&oh=00_AfYJC9VvXuf8D2ARPG9emyR7TzCdKSbWXZz27jcopaYhIg&oe=68BD3E9E">
+          <img referrerpolicy="no-referrer" alt="Broadway 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476208334_8794403030685004_6911172767130474421_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=0WV1SXwwyHsQ7kNvwEaa6P1&_nc_oc=AdkeqacMzWyLhRiw2JOZx2Pj1HHzgNHxjKTRXxQYWFyqep86r2mdBP4wC1Ftxn30tb8&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=Tu5EigSz8SFR_QmY3x6sxA&oh=00_AfYgTSgIfQfb5OfNSU7kVhLQUuQbTZZFjTe_61ZCGy6b_w&oe=68BD35AA">
+          <img referrerpolicy="no-referrer" alt="Broadway 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/476235158_8794403050685002_1692559426561471039_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=Nz-JKoA-WzkQ7kNvwHD7Yke&_nc_oc=AdnANNXsxNNdEPNoRf7PN5_DGs0l-LqD2k4PjBY_mbV5UqkxOwya6eKWk1VEoVEkVAY&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=LkD0BWFScxe3e5GLAwKv6Q&oh=00_AfYUHVvmR2yc__p7QRaCT1Y0pE3pHpA2-POVQ24Qfhg-tA&oe=68BD36EC">
+        </div>
+      </div>
+
+      <div class="gallery-set reveal" id="gal-ritmos" aria-label="Ritmos del Mundo">
+        <div class="gallery-grid">
+          <img referrerpolicy="no-referrer" alt="Ritmos 1" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/83239315_2476519209140116_4418371507529449472_n.jpg?_nc_cat=109&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=kSgLOwFuLsUQ7kNvwG_FF_-&_nc_oc=Adl6P0G9zDF_v7s5SWpMFcLkLC7hPu9ox09IkwuVCE7j64yZfGu2Z3xRDIqsZwsuJ78&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=ePffBEcKudkS8nJAuQi6Xw&oh=00_AfZM_OLQacAVLjL-CL1ciB0hhWclqQEwaEDeonGxIOxTTg&oe=68DEE250">
+          <img referrerpolicy="no-referrer" alt="Ritmos 2" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t1.6435-9/82987997_2479023388889698_7001008649116057600_n.jpg?_nc_cat=107&ccb=1-7&_nc_sid=833d8c&_nc_ohc=5GVgJpS9SRoQ7kNvwGQClxs&_nc_oc=AdkAe7Kf_r0iPVWthyQIlbK73y907lk-sGGVGY1-SHpLSv60jXz-e6PG755aI1gYPZs&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=pomEgk6xO_L9PYZeU5nlHw&oh=00_AfZgdSi3W8l_YBEMxulm5peFkNcbRx6nvvpxNwjZeX3STA&oe=68DEEE90">
+          <img referrerpolicy="no-referrer" alt="Ritmos 3" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/481355225_953934823563927_9041653280906719334_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=VykdKJRo9GgQ7kNvwGWj2qA&_nc_oc=AdmSAaAVqWCKEy0-k52pjFva7Vrcc1mjALrnBDuNhIuPtiztgMOtXnVEirU--IefVLA&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=C4B4cokksCt7HjiQFfoBMg&oh=00_AfaJesUqRff8rYzfyTEGxfZZi3FKrtRIdyn8_zU2WRkeow&oe=68BD5A6B">
+          <img referrerpolicy="no-referrer" alt="Ritmos 4" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/482086771_958736739750402_8192582697858547411_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=833d8c&_nc_ohc=smIreTu-1gEQ7kNvwFptLoT&_nc_oc=Adl2Ep5433V64X6AMHMEDs6Bs-7KB-DnCLfiy5D4ERjAR75V_5AJy0UqAdhC5-NyTP4&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=179qfy16QMubxpXvdPZloA&oh=00_AfbQ40QVMXyiv9rWTR17qjugEYRBKYVxpn8gAzmkep24fg&oe=68BD54A9">
+          <img referrerpolicy="no-referrer" alt="Ritmos 5" src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/508602855_9699953486796616_4061632575349870144_n.jpg?_nc_cat=100&ccb=1-7&_nc_sid=833d8c&_nc_ohc=LuVe0CWfYQ0Q7kNvwEnfbfe&_nc_oc=AdlCOVguaJzreG3ed0kWCqVLdphvW7zVRp_RV0Hgayqc1CdJ18bubwyN-FzuVDRabkI&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=bm8eoT3jyYbUFhnnzou9pA&oh=00_AfZuEBdBhWFdOhMb4siUv3mv1Cv2FLuhw30WbckC9yY27w&oe=68BD4DC9">
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Sobre nosotros -->
+  <section class="section" id="about">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Sobre nosotros</h2>
+      </header>
+
+      <div class="about">
+        <div class="about-grid">
+          <p class="reveal">
+            La Compañía de Danza y Proyección Escénica Adagio es un proyecto social humano fundado el
+            <strong>16 de agosto de 2016</strong> en Santa Cruz, Guanacaste, bajo la Dirección General de
+            <strong>Carlos Andrés Ruiz</strong> y la Dirección Ejecutiva de <strong>Karol Arianna Baltodano</strong>.
+          </p>
+
+          <div class="about-box reveal-up">
+            <h3 class="subtitle-strong">Misión</h3>
+            <p>Promover cultura, salud y valores por medio de la danza.</p>
+          </div>
+
+          <div class="about-box reveal-up delay-1">
+            <h3 class="subtitle-strong">Visión</h3>
+            <p>Ser referentes en Costa Rica en el uso de la danza como herramienta social.</p>
+          </div>
+
+          <div class="values reveal">
+            <h3 class="subtitle-strong">Valores</h3>
+            <ul class="bullets">
+              <li>Identidad, disciplina, trabajo en equipo</li>
+              <li>Vocación de servicio</li>
+              <li>Creatividad y belleza</li>
+            </ul>
+          </div>
+
+          <div class="objectives reveal">
+            <h3 class="subtitle-strong">Objetivos</h3>
+            <p>Crear un núcleo sociocultural; disfrutar y transmitir la danza; fomentar investigación y vínculos artísticos; sensibilización; autoexpresión; uso de nuevas tecnologías, y acceso a la danza desde edades tempranas. </p>
+          </div>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-card reveal-up"><h4 class="subtitle-strong">Dirección</h4><p>Diagonal a la Torre de la Iglesia Católica (2da Planta), Santa Cruz, Guanacaste.</p></div>
+          <div class="contact-card reveal-up delay-1"><h4 class="subtitle-strong">Horarios</h4><p>L–V: 4:00–22:00 · D: 9:00–18:00 · Sáb: cerrado</p></div>
+          <div class="contact-card reveal-up delay-2"><h4 class="subtitle-strong">Contacto</h4><p>📞 +506 6007-1826<br>📧 adagio_danzasc27@gmail.com</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Matrícula -->
+  <section class="section cta" id="enroll" aria-label="Matrícula Adagio">
+    <div class="container cta-inner">
+      <div class="cta-copy reveal">
+        <h2 class="title-section">Matricúlate</h2>
+        <p class="subtitle">Completa tus datos para iniciar tu formación artística.</p>
+      </div>
+
+      <form class="grid form reveal-up" onsubmit="return handleEnroll(event)">
+        <fieldset class="field-block">
+          <legend>Datos personales</legend>
+          <label><span>Nombre completo</span><input type="text" name="fullName" required></label>
+          <label><span>Fecha de nacimiento</span><input type="date" name="birthDate" required></label>
+          <label><span>Edad</span><input type="number" name="age" min="3" max="100" required></label>
+          <label><span>Cédula / Documento</span><input type="text" name="id" required></label>
+          <label class="span-2"><span>Dirección</span><input type="text" name="address" required></label>
+          <label><span>Teléfono / WhatsApp</span><input type="tel" name="phone" required></label>
+          <label><span>Correo electrónico</span><input type="email" name="email" required></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Responsable (si es menor de edad)</legend>
+          <label><span>Nombre del responsable</span><input type="text" name="guardian"></label>
+          <label><span>Relación</span><input type="text" name="relation"></label>
+          <label><span>Teléfono</span><input type="tel" name="guardianPhone"></label>
+          <label><span>Correo</span><input type="email" name="guardianEmail"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Datos médicos</legend>
+          <label><span>Tipo de sangre</span><input type="text" name="blood"></label>
+          <label class="span-2"><span>Alergias</span><input type="text" name="allergies"></label>
+          <label class="span-2"><span>Condiciones médicas</span><textarea name="conditions" rows="3"></textarea></label>
+          <label class="span-2"><span>Contacto de emergencia</span><input type="text" name="emergency"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Académico/Artístico</legend>
+          <label><span>Programa</span>
+            <select name="program" required>
+              <option value="">Selecciona…</option>
+              <option>Formación Artística</option>
+              <option>Danza Urbana</option>
+              <option>Folklor</option>
+            </select>
+          </label>
+          <label><span>Nivel</span>
+            <select name="level" required>
+              <option>Principiante</option>
+              <option>Intermedio</option>
+              <option>Avanzado</option>
+            </select>
+          </label>
+          <label class="span-2"><span>Experiencia previa</span><textarea name="experience" rows="2"></textarea></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Administrativo</legend>
+          <label><span>Fecha de inscripción</span><input type="date" name="enrollDate" required></label>
+          <label><span>Código de estudiante</span><input type="text" name="studentCode"></label>
+          <label><span>Forma de pago</span>
+            <select name="payMethod" required>
+              <option>Mensualidad</option><option>Trimestral</option><option>Anual</option>
+            </select>
+          </label>
+          <label><span>Estado de pago</span>
+            <select name="payStatus" required>
+              <option>Cancelado</option><option>Pendiente</option><option>Beca</option>
+            </select>
+          </label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Autorizaciones</legend>
+          <label class="check"><input type="checkbox" name="imageConsent"> <span>Autorizo uso de imagen</span></label>
+          <label class="check"><input type="checkbox" name="rules" required> <span>Declaro haber leído y aceptar el reglamento</span></label>
+        </fieldset>
+
+        <button class="btn btn-primary span-2 ripple" type="submit">Enviar matrícula</button>
+        <p class="form-note span-2">* Formulario de demostración.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contrataciones -->
+  <section class="section" id="bookings" aria-label="Contrataciones de shows">
+    <div class="container">
+      <header class="section-head reveal">
+        <h2 class="title-section">Contrata un show</h2>
+        <p class="subtitle">Cuéntanos de tu evento y te contactamos para coordinar.</p>
+      </header>
+
+      <form class="grid form reveal-up" onsubmit="return handleBooking(event)">
+        <fieldset class="field-block">
+          <legend>Datos del cliente</legend>
+          <label><span>Nombre / Razón social</span><input type="text" name="client" required></label>
+          <label><span>Cédula / Jurídica</span><input type="text" name="legalId"></label>
+          <label class="span-2"><span>Persona de contacto</span><input type="text" name="contact"></label>
+          <label><span>Teléfono</span><input type="tel" name="clientPhone" required></label>
+          <label><span>Correo</span><input type="email" name="clientEmail" required></label>
+          <label class="span-2"><span>Dirección de facturación</span><input type="text" name="billing"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Datos del evento</legend>
+          <label><span>Tipo de evento</span><input type="text" name="eventType" required></label>
+          <label><span>Nombre del evento</span><input type="text" name="eventName"></label>
+          <label><span>Fecha</span><input type="date" name="eventDate" required></label>
+          <label><span>Hora</span><input type="time" name="eventTime" required></label>
+          <label class="span-2"><span>Lugar / Dirección</span><input type="text" name="eventPlace" required></label>
+          <label><span>Duración estimada</span><input type="text" name="duration"></label>
+          <label><span>Público estimado</span><input type="number" name="audience" min="1"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Servicio requerido</legend>
+          <label class="span-2"><span>Show solicitado</span>
+            <select name="show" required>
+              <option value="">Selecciona…</option>
+              <option>Urban Pulse ($750)</option>
+              <option>Alma Latina ($750)</option>
+              <option>Raíces Ticas ($850)</option>
+              <option>Épica Fantasía ($950)</option>
+              <option>Broadway Lights ($950)</option>
+              <option>Ritmos del Mundo ($1000)</option>
+            </select>
+          </label>
+          <label><span>N° de presentaciones</span><input type="number" name="sets" min="1" value="1"></label>
+          <label class="span-2"><span>Requerimientos especiales</span><textarea name="reqs" rows="2"></textarea></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Técnico y Logística</legend>
+          <label class="span-2"><span>Espacio / Medidas</span><input type="text" name="stage"></label>
+          <label><span>Iluminación/Sonido</span><input type="text" name="tech"></label>
+          <label><span>Accesos (camerinos/estacionamiento)</span><input type="text" name="access"></label>
+          <label><span>Ensayo / Montaje previo</span><input type="text" name="rehearsal"></label>
+        </fieldset>
+
+        <fieldset class="field-block">
+          <legend>Administrativo y financiero</legend>
+          <label><span>Forma de pago</span><select name="pay"><option>Efectivo</option><option>Transferencia</option><option>Cheque</option><option>Depósito</option></select></label>
+          <label><span>Depósito/Adelanto</span><input type="text" name="deposit"></label>
+          <label><span>Fecha límite de pago</span><input type="date" name="deadline"></label>
+          <label><span>N° de factura</span><input type="text" name="invoice"></label>
+        </fieldset>
+
+        <button class="btn btn-primary span-2 ripple" type="submit">Solicitar cotización</button>
+        <p class="form-note span-2">* Formulario de demostración.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer / Contacto -->
+  <footer class="footer" id="contact">
+    <div class="container footer-grid">
+      <div class="reveal">
+        <a class="brand brand-footer" href="#home" aria-label="Ir al inicio">
+          <!-- Solo imagen del logo -->
+          <img class="brand-logo footer-logo" alt="Logo Adagio" referrerpolicy="no-referrer"
+               src="https://scontent.fsjo14-1.fna.fbcdn.net/v/t39.30808-6/481988157_962939772663432_714098607035278162_n.jpg?_nc_cat=103&ccb=1-7&_nc_sid=127cfc&_nc_ohc=cS45J_KZuPcQ7kNvwFC5wqj&_nc_oc=AdkeDAhgWPEKPExABgAxUP34vK0Ve9QYOks0-1ZCQ27dJP_sUYBXSTafAFOjOL6pxzo&_nc_zt=23&_nc_ht=scontent.fsjo14-1.fna&_nc_gid=TOZGsXkDnLGYOqCJaI4gjQ&oh=00_AfaN1GaTkb7YDzjE9Qz5EN2B0b9jDF8CApN9UNU9MsVYbg&oe=68BD547D">
+        </a>
+        <p>Expresión, cultura y comunidad a través de la danza.</p>
+        <div class="social">
+          <a href="#gallery">Galería</a>
+          <a href="mailto:adagio_danzasc27@gmail.com">Email</a>
+          <a href="tel:+50660071826">Teléfono</a>
+        </div>
+      </div>
+
+      <div class="reveal delay-1">
+        <h4 class="subtitle-strong">Ubicación & Horario</h4>
+        <p>Diagonal a la Torre de la Iglesia Católica (2da Planta), Santa Cruz, Guanacaste</p>
+        <p>L–V: 4:00–22:00 · D: 9:00–18:00 · Sáb: cerrado</p>
+      </div>
+
+      <div class="reveal delay-2">
+        <h4 class="subtitle-strong">Enlaces rápidos</h4>
+        <nav class="footer-links">
+          <a href="#home">Inicio</a>
+          <a href="#about">Sobre nosotros</a>
+          <a href="#services">Servicios</a>
+          <a href="#gallery">Galería</a>
+          <a href="#enroll">Matrícula</a>
+          <a href="#bookings">Contrataciones</a>
+          <a href="#contact">Contacto</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Compañía Adagio. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- Modales (Detalles) -->
+  <dialog class="modal" id="modal-formacion" aria-labelledby="mf-title">
+    <div class="modal-box">
+      <h3 id="mf-title" class="subtitle-strong">Formación Artística en Danza</h3>
+      <p>Un espacio para desarrollar talento y valores por medio de la danza.</p>
+      <ul class="bullets">
+        <li>Niñez y juventud</li>
+        <li>Cuota mensual: <strong>$50</strong></li>
+        <li>Santa Cruz, Guanacaste</li>
+      </ul>
+      <div class="modal-actions">
+        <button class="btn btn-secondary ripple" data-close>Volver</button>
+        <a class="btn btn-primary ripple" href="#enroll">Matricular</a>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="modal" id="modal-shows" aria-labelledby="ms-title">
+    <div class="modal-box">
+      <h3 id="ms-title" class="subtitle-strong">Shows disponibles</h3>
+      <ul class="bullets">
+        <li>Urban Pulse – <strong>$750</strong></li>
+        <li>Alma Latina – <strong>$750</strong></li>
+        <li>Raíces Ticas – <strong>$850</strong></li>
+        <li>Épica Fantasía – <strong>$950</strong></li>
+        <li>Broadway Lights – <strong>$950</strong></li>
+        <li>Ritmos del Mundo – <strong>$1000</strong></li>
+      </ul>
+      <div class="modal-actions">
+        <button class="btn btn-secondary ripple" data-close>Volver</button>
+        <a class="btn btn-primary ripple" href="#bookings">Solicitar</a>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Lightbox -->
+  <dialog class="lightbox" id="lightbox" aria-label="Vista de imagen ampliada">
+    <img id="lightboxImg" alt="Imagen ampliada" />
+    <button class="lightbox-close" data-lightbox-close aria-label="Cerrar">×</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
